@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shruti Rasegaokar | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Canvas Particle Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Shruti<span>.</span></a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Education & Internships</a>
+                <a href="#credentials">Certifications</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            
+            <div class="nav-socials">
+                <a href="https://www.linkedin.com/in/shruti-rasegaokar" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            
+            <button class="mobile-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <span class="greet-badge">Open to Opportunities</span>
+            <h1>Shruti Rasegaokar</h1>
+            <h2 class="typewriter-container">I'm a <span id="typewriter"></span></h2>
+            <p>Aspiring Full Stack & Android Developer. Experienced in creating dynamic web applications, implementing machine learning security models, and designing graphic elements.</p>
+            
+            <div class="hero-actions">
+                <a href="https://www.linkedin.com/in/shruti-rasegaokar" target="_blank" class="btn primary-btn">Connect on LinkedIn</a>
+                <a href="#projects" class="btn secondary-btn">View Projects</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section scroll-reveal">
+        <div class="section-title">
+            <span>Discover</span>
+            <h2>About Me</h2>
+            <div class="line"></div>
+        </div>
+        
+        <div class="about-grid">
+            <div class="about-text-card">
+                <p>Hello! I am <strong>Shruti Jitendra Rasegaokar</strong>. I am currently pursuing my B.Tech degree at <strong>St. Vincent Pallotti College of Engineering and Technology</strong>. I am highly passionate about full stack web technologies, Android applications, data analytics, and IoT innovations.</p>
+                <p>Through hands-on internships at <strong>Qaswa Tech</strong> and <strong>Google Developers</strong> (Virtual Android), as well as graphic design exposure at <strong>Codec</strong>, I've cultivated a versatile skill set. I bridge the gap between logical backend algorithms, security analysis, and responsive user experiences.</p>
+            </div>
+            
+            <div class="skills-card">
+                <h3>Core Competencies</h3>
+                <div class="skills-grid">
+                    <div class="skill-badge" data-glow="java">
+                        <i class="fab fa-java"></i>
+                        <span>Java & JS</span>
+                    </div>
+                    <div class="skill-badge" data-glow="android">
+                        <i class="fab fa-android"></i>
+                        <span>Android SDK</span>
+                    </div>
+                    <div class="skill-badge" data-glow="js">
+                        <i class="fab fa-react"></i>
+                        <span>React JS</span>
+                    </div>
+                    <div class="skill-badge" data-glow="oop">
+                        <i class="fas fa-chart-bar"></i>
+                        <span>Data Analytics</span>
+                    </div>
+                    <div class="skill-badge" data-glow="exceptions">
+                        <i class="fas fa-network-wired"></i>
+                        <span>IoT & AI</span>
+                    </div>
+                    <div class="skill-badge" data-glow="xml">
+                        <i class="fas fa-palette"></i>
+                        <span>Graphic Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section scroll-reveal">
+        <div class="section-title">
+            <span>Portfolio</span>
+            <h2>Featured Projects</h2>
+            <div class="line"></div>
+        </div>
+        
+        <div class="projects-grid">
+            <!-- Project 1: Student Registration Portal -->
+            <div class="project-card" onclick="openProjectModal('student-portal')">
+                <div class="project-banner bg-gradient-blue">
+                    <i class="fas fa-user-gradle project-icon"><i class="fas fa-graduation-cap"></i></i>
+                </div>
+                <div class="project-details">
+                    <span class="project-category">Web Application</span>
+                    <h3>Student Registration Portal</h3>
+                    <p>An interactive, full-stack portal designed to capture, validate, and manage academic registration records and database entries securely.</p>
+                    <div class="project-tags">
+                        <span>HTML/CSS</span>
+                        <span>JavaScript</span>
+                        <span>SQL</span>
+                    </div>
+                    <button class="btn-text">View Details <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Project 2: Intrusion Detection System -->
+            <div class="project-card" onclick="openProjectModal('intrusion-detection')">
+                <div class="project-banner bg-gradient-orange">
+                    <i class="fas fa-shield-halved project-icon"><i class="fas fa-user-shield"></i></i>
+                </div>
+                <div class="project-details">
+                    <span class="project-category">Security / AI</span>
+                    <h3>Intrusion Detection System</h3>
+                    <p>A smart security application identifying network vulnerabilities, cyber threats, and anomalous patterns using machine learning models.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Security</span>
+                        <span>AI/ML</span>
+                    </div>
+                    <button class="btn-text">View Details <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Project 3: Smart Classroom IoT Project -->
+            <div class="project-card ongoing-card" onclick="openProjectModal('smart-classroom')">
+                <div class="project-banner bg-gradient-green">
+                    <span class="ongoing-badge">Ongoing Project</span>
+                    <i class="fas fa-laptop-house project-icon"><i class="fas fa-lightbulb"></i></i>
+                </div>
+                <div class="project-details">
+                    <span class="project-category">IoT / Hardware Integration</span>
+                    <h3>Smart Classroom IoT Based Project</h3>
+                    <p>An active, ongoing project integrating sensor arrays and microcontrollers to automate energy consumption and classroom equipment.</p>
+                    <div class="project-tags">
+                        <span>IoT Sensors</span>
+                        <span>Microcontrollers</span>
+                        <span>Automation</span>
+                    </div>
+                    <div class="project-actions-row">
+                        <button class="btn-text">View Specifications <i class="fas fa-arrow-right"></i></button>
+                        <a href="https://www.linkedin.com/in/shruti-rasegaokar" target="_blank" onclick="event.stopPropagation()" class="project-ongoing-link"><i class="fas fa-info-circle"></i> Connect for Updates</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Internships Section -->
+    <section id="experience" class="education-section scroll-reveal">
+        <div class="section-title">
+            <span>My Journey</span>
+            <h2>Education & Internships</h2>
+            <div class="line"></div>
+        </div>
+        
+        <div class="timeline">
+            <!-- Internship 1: Qaswa Tech -->
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">June 2026 - Present</span>
+                    <h3>Full Stack Development Intern</h3>
+                    <h4>Qaswa Tech</h4>
+                    <p>Working on full stack web applications, designing user flows, integrating database layers, and building custom client solutions.</p>
+                </div>
+            </div>
+
+            <!-- Internship 2: Google Developer Virtual -->
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">Virtual</span>
+                    <h3>Android Virtual Internship</h3>
+                    <h4>Google Developer Program</h4>
+                    <p>Collaborated on native mobile apps, implemented activity workflows, XML layouts, and explored core mobile performance parameters.</p>
+                </div>
+            </div>
+
+            <!-- Internship 3: Codec -->
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">Graphic Intern</span>
+                    <h3>Graphic Design Internship</h3>
+                    <h4>Codec</h4>
+                    <p>Designed vector assets, custom visual templates, digital print graphics, and enhanced user interfaces for client-facing software.</p>
+                </div>
+            </div>
+
+            <!-- Education 1: B.Tech -->
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">2023 - Present (Pursuing)</span>
+                    <h3>Bachelor of Technology (B.Tech)</h3>
+                    <h4>St. Vincent Pallotti College of Engineering and Technology</h4>
+                    <p>Studying Core Software Engineering, Database Systems, IoT Architectures, and Object-Oriented Analysis.</p>
+                </div>
+            </div>
+            
+            <!-- Education 2: Diploma -->
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">Completed</span>
+                    <h3>Diploma in Engineering</h3>
+                    <h4>Anjuman Polytechnic Sadar</h4>
+                    <p>Laid solid foundation in computer engineering concepts, hardware architectures, and standard programming techniques.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications & Certifications Section -->
+    <section id="credentials" class="credentials-section scroll-reveal">
+        <div class="section-title">
+            <span>Credentials</span>
+            <h2>Publications & Certifications</h2>
+            <div class="line"></div>
+        </div>
+
+        <div class="credentials-grid">
+            <!-- Publications Card -->
+            <div class="credential-card">
+                <div class="credential-header">
+                    <i class="fas fa-file-invoice"></i>
+                    <h3>Publications</h3>
+                </div>
+                <ul class="credential-list">
+                    <li>
+                        <span class="badge">Paper Published</span>
+                        <h4>Analyze Sales Performance of Customer Data</h4>
+                        <p>A research study utilizing statistical methods and analytical models to process transactional data and evaluate sales velocity and demographic behaviors.</p>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Certifications Card -->
+            <div class="credential-card">
+                <div class="credential-header">
+                    <i class="fas fa-award"></i>
+                    <h3>Certifications</h3>
+                </div>
+                <ul class="credential-list">
+                    <li>
+                        <span class="badge">Analytics</span>
+                        <h4>Data Analytics Course</h4>
+                        <p>Focused on data cleaning, processing pipelines, statistical regression, and visualization techniques.</p>
+                    </li>
+                    <li>
+                        <span class="badge">Artificial Intelligence</span>
+                        <h4>Explainable AI (XAI) Course</h4>
+                        <p>Exploring model interpretability, SHAP/LIME techniques, and explaining deep neural network decisions.</p>
+                    </li>
+                    <li>
+                        <span class="badge">Frontend</span>
+                        <h4>React JS and JavaScript Course</h4>
+                        <p>Authorized by Scaler. Covered modern ES6+ features, state hooks, React Virtual DOM, and component rendering cycles.</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+        <div class="section-title">
+            <span>Get In Touch</span>
+            <h2>Let's Connect</h2>
+            <div class="line"></div>
+        </div>
+        
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p>Feel free to reach out to discuss internship roles, collaborative projects, or full stack opportunities!</p>
+                
+                <div class="info-list">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span>Email</span>
+                            <a href="mailto:shrutirasegaokar0@gmail.com">shrutirasegaokar0@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-linkedin-in"></i>
+                        <div>
+                            <span>LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/shruti-rasegaokar" target="_blank">shruti-rasegaokar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form-container">
+                <form id="contact-form" onsubmit="handleFormSubmit(event)">
+                    <div class="input-group">
+                        <input type="text" id="form-name" required placeholder="Your Name">
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="form-email" required placeholder="Your Email">
+                    </div>
+                    <div class="input-group">
+                        <textarea id="form-message" rows="5" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Shruti Jitendra Rasegaokar. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Case Study Modal System -->
+    <div class="modal-overlay" id="project-modal" onclick="closeProjectModal()">
+        <div class="modal-card" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeProjectModal()">&times;</button>
+            <div id="modal-content-container">
+                <!-- Content will load dynamically from JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
